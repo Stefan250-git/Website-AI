@@ -5,7 +5,7 @@
 .portal-home .portal-footer { background: rgba(245, 243, 238, .9); }
 .portal-shell { width: min(1120px, 100%); margin-inline: auto; padding-inline: clamp(20px, 4vw, 48px); }
 .portal-header { background: var(--white); border-bottom: 1px solid var(--line); }
-.portal-header-inner { min-height: 88px; padding-block: 16px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.portal-header-inner { width: 100%; max-width: var(--max); padding-inline: var(--gutter); min-height: 88px; padding-block: 16px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .portal-header .logo { min-width: 0; flex-shrink: 1; white-space: normal; }
 .portal-header .logo-text { min-width: 0; }
 .portal-contact { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 10px 20px; border: 1px solid var(--green); border-radius: 7px; color: var(--white); background: var(--green); font-size: 14px; font-weight: 600; text-decoration: none; }
