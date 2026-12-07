@@ -44,4 +44,5 @@ JPG, komprimiert auf unter 300 KB.
 | portrait-freigestellt.png | vom Auftraggeber bereitgestellt (freigestellt) | (Fotograf/Quelle ergänzen) | | | 02.11.2026 |
 | ueber-mich.jpg | vom Auftraggeber bereitgestellt (Herkunft ergänzen; falls KI-generiert: Generator und Nutzungsbedingungen) | | | | 02.11.2026 |
 | ueber-mich-raum.jpg | Unsplash, Bild-ID photo-1571624436279-b272aff752b5 (bearbeitet: Wandbild entfernt, Monitor ergänzt) | (ergänzen) | Unsplash-Lizenz (kostenlose Nutzung, keine Namensnennung nötig) | ja | 02.11.2026 |
+| lounge.png | Vom Auftraggeber am 07.12.2026 bereitgestellt; Hintergrund der neuen Einstiegsseite, verwaschene Darstellung per CSS. | | | | 07.12.2026 |
 | natur.jpg | | | | | |
