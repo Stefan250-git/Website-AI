@@ -16,7 +16,6 @@
   --text: #0d1d37;
   --muted: #5d6578;
   --line: #e3ded3;
-  --logo-blue: #234d97;
 
   --font: "Segoe UI", Arial, sans-serif;
   --max: 1400px;
@@ -156,7 +155,7 @@ h3 { font-size: 1.3rem; line-height: 1.3; letter-spacing: -0.005em; }
 
 /* Logo als Text: transparenter Hintergrund, passt sich dem jeweiligen Abschnitt an */
 .logo {
-  --logo-ink: var(--navy); --logo-tag: var(--logo-blue); --logo-rule: rgba(13, 29, 55, .4);
+  --logo-ink: var(--green); --logo-tag: var(--green); --logo-rule: rgba(13, 29, 55, .4);
   display: flex; align-items: center; gap: 14px; flex-shrink: 0; white-space: nowrap;
   text-decoration: none; color: var(--logo-ink); line-height: 1.2;
 }
@@ -168,7 +167,7 @@ h3 { font-size: 1.3rem; line-height: 1.3; letter-spacing: -0.005em; }
 .logo-text { display: grid; gap: 4px; }
 .logo-name { font-size: .88rem; letter-spacing: .2em; text-transform: uppercase; }
 .logo-tag { font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--logo-tag); }
-.logo-light { --logo-ink: var(--white); --logo-tag: #a9c0e8; --logo-rule: rgba(255, 255, 255, .4); }
+.logo-light { --logo-ink: var(--white); --logo-tag: var(--green-light); --logo-rule: rgba(255, 255, 255, .4); }
 
 .nav-list { display: flex; align-items: center; gap: 4px; list-style: none; }
 .nav-list > li { position: relative; display: flex; align-items: center; }
