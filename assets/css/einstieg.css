@@ -23,12 +23,12 @@
 .portal-footer-inner, .portal-footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 .portal-footer-inner { justify-content: space-between; }
 .portal-footer a { padding-block: 8px; text-underline-offset: 4px; }
-.coaching-main { flex: 1; padding-block: 36px 100px; }
+.coaching-main { flex: 1; width: 100%; max-width: var(--max); padding-block: 36px 100px; }
 .portal-breadcrumb { display: flex; gap: 12px; font-size: 14px; color: var(--muted); }
 .portal-breadcrumb a { text-underline-offset: 4px; }
-.coaching-intro { max-width: 850px; padding-block: clamp(60px, 10vh, 120px); }
+.coaching-intro { max-width: none; padding-block: clamp(60px, 10vh, 120px); }
 .coaching-intro h1 { font-size: clamp(44px, 7vw, 76px); }
-.coaching-claim { margin-top: 24px; max-width: 30ch; font-size: clamp(25px, 3.8vw, 40px); line-height: 1.4; color: var(--navy-80); }
+.coaching-claim { margin-top: 24px; max-width: none; font-size: clamp(25px, 3.8vw, 40px); line-height: 1.4; color: var(--navy-80); }
 .coaching-intro .portal-contact { margin-top: 36px; }
 @media (max-width: 640px) {
   .portal-header-inner { min-height: 76px; gap: 12px; }
