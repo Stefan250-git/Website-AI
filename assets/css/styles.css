@@ -155,7 +155,7 @@ h3 { font-size: 1.3rem; line-height: 1.3; letter-spacing: -0.005em; }
 
 /* Logo als Text: transparenter Hintergrund, passt sich dem jeweiligen Abschnitt an */
 .logo {
-  --logo-ink: var(--green); --logo-tag: var(--green); --logo-rule: rgba(13, 29, 55, .4);
+  --logo-ink: var(--navy); --logo-tag: var(--green); --logo-rule: rgba(13, 29, 55, .4);
   display: flex; align-items: center; gap: 14px; flex-shrink: 0; white-space: nowrap;
   text-decoration: none; color: var(--logo-ink); line-height: 1.2;
 }
