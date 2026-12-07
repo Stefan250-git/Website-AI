@@ -1082,12 +1082,15 @@ h3 { font-size: 1.3rem; line-height: 1.3; letter-spacing: -0.005em; }
 .footer-coach-badge figcaption { margin-top: 12px; color: #fff; font-size: 11px; line-height: 16px; white-space: nowrap; }
 .badge-btn-coach { position: relative; margin-inline: auto; background: transparent; box-shadow: none; }
 .badge-btn-coach:hover { box-shadow: none; }
+.badge-btn-coach img { width: 42px; height: 44px; object-fit: cover; }
 .badge-zoom-icon { position: absolute; right: -5px; bottom: -5px; box-sizing: content-box; padding: 3px; border-radius: 50%; background: var(--white); color: var(--navy); fill: none; stroke: currentColor; stroke-width: 2; }
 .badge-gallery { box-sizing: border-box; width: min(1120px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 48px 20px 24px; color: var(--navy); }
 .badge-gallery-row { display: flex; align-items: flex-start; gap: 20px; overflow-x: auto; padding-bottom: 12px; }
 .badge-gallery-row figure { flex: 1 0 180px; min-width: 0; margin: 0; text-align: center; }
 .badge-gallery-row button { width: 100%; }
 .badge-gallery-row img { width: 100%; height: 260px; max-width: none; max-height: min(260px, 55dvh); object-fit: contain; }
+.badge-gallery-row figure:first-child button { height: min(260px, 55dvh); display: flex; align-items: center; justify-content: center; }
+.badge-gallery-row figure:first-child img { width: min(100%, 245px); height: auto; aspect-ratio: 378 / 400; object-fit: cover; }
 .badge-gallery-row figcaption { margin-top: 12px; font-size: 13px; line-height: 1.5; }
 .badge-gallery .badge-gallery-close { position: absolute; top: 8px; right: 12px; padding: 6px 10px; font-size: 28px; line-height: 1; cursor: pointer; }
 .badge-gallery button:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
