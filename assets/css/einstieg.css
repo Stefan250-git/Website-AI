@@ -9,6 +9,7 @@
 .portal-header .logo { min-width: 0; flex-shrink: 1; white-space: normal; }
 .portal-header .logo-text { min-width: 0; }
 .portal-contact { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 10px 20px; border: 1px solid var(--green); border-radius: 7px; color: var(--white); background: var(--green); font-size: 14px; font-weight: 600; text-decoration: none; }
+.portal-contact.btn { border-color: rgba(255, 255, 255, .22); }
 .portal-contact:hover { color: var(--white); background: var(--green-dark); border-color: var(--green-dark); }
 .portal-main { flex: 1; display: grid; align-content: center; padding-block: 80px 104px; }
 .portal-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
