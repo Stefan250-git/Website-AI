@@ -327,7 +327,7 @@
       '<h4>Entscheidungsmatrix</h4>' + matrix +
 
       '<div class="wiz-actions">' +
-      '<a class="btn btn-primary" href="index.html#kontakt">Ergebnis im Erstgespräch besprechen</a>' +
+      '<a class="btn btn-primary" href="ki.html#kontakt">Ergebnis im Erstgespräch besprechen</a>' +
       '<button type="button" class="btn btn-secondary" data-action="restart">Neu starten</button>' +
       '<button type="button" class="link-btn" data-action="back">← Letzte Frage ändern</button>' +
       '</div>' +

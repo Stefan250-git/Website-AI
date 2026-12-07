@@ -18,7 +18,7 @@
   var START_TOPICS = ["injection", "daten", "taeuschung", "falsch", "verantwortung"];
   var PER_ROUND = 3;
   var LETTERS = ["A", "B", "C"];
-  var CONTACT = "index.html#kontakt";
+  var CONTACT = "ki.html#kontakt";
   var STORE = "ki-sicherheit";
 
   var stage = dialog.querySelector(".check-stage");
