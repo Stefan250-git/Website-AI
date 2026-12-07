@@ -2,11 +2,9 @@
 .portal-page { min-height: 100svh; display: flex; flex-direction: column; }
 .portal-shell { width: min(1120px, 100%); margin-inline: auto; padding-inline: clamp(20px, 4vw, 48px); }
 .portal-header { background: var(--white); border-bottom: 1px solid var(--line); }
-.portal-header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.portal-brand { display: inline-flex; align-items: center; gap: 16px; color: var(--navy); text-decoration: none; }
-.portal-brand:hover { color: var(--navy); }
-.portal-brand-mark { padding-right: 16px; border-right: 1px solid var(--green); font-size: 28px; font-weight: 600; line-height: 1; letter-spacing: -.06em; }
-.portal-brand-name { font-size: 16px; font-weight: 700; }
+.portal-header-inner { min-height: 88px; padding-block: 16px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.portal-header .logo { min-width: 0; flex-shrink: 1; white-space: normal; }
+.portal-header .logo-text { min-width: 0; }
 .portal-contact { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 10px 20px; border: 1px solid var(--green); border-radius: 7px; color: var(--white); background: var(--green); font-size: 14px; font-weight: 600; text-decoration: none; }
 .portal-contact:hover { color: var(--white); background: var(--green-dark); border-color: var(--green-dark); }
 .portal-main { flex: 1; display: grid; align-content: center; padding-block: 80px 104px; }
@@ -31,9 +29,6 @@
 .coaching-intro .portal-contact { margin-top: 36px; }
 @media (max-width: 640px) {
   .portal-header-inner { min-height: 76px; gap: 12px; }
-  .portal-brand { gap: 10px; }
-  .portal-brand-mark { padding-right: 10px; font-size: 25px; }
-  .portal-brand-name { font-size: 14px; }
   .portal-contact { padding-inline: 14px; }
   .portal-main { padding-block: 40px 56px; }
   .portal-choices { grid-template-columns: 1fr; gap: 20px; }
