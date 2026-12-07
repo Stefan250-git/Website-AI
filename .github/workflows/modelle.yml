@@ -27,7 +27,8 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeit installieren
-        run: pip install --only-binary=:all: pyarrow==26.0.1
+        run: |
+          pip install --only-binary=:all: pyarrow==26.0.1
 
       - name: Leaderboard abrufen
         run: python scripts/update_models.py
