@@ -8,9 +8,10 @@
 .coaching-section-heading h2 { overflow-wrap: normal; word-break: normal; hyphens: none; }
 .coaching-copy { min-width: 0; color: var(--muted); }
 .coaching-copy > * + *, .coaching-detail-body > * + * { margin-top: 20px; }
-.coaching-copy p, .coaching-copy li { max-width: 72ch; }
+.coaching-copy p, .coaching-copy li { max-width: none; }
 .coaching-copy ul { padding-left: 1.2em; }
-.coaching-copy li + li { margin-top: 10px; }
+.coaching-copy li { color: var(--green); font-weight: 600; padding-block: 6px; }
+.coaching-copy li + li { margin-top: 12px; }
 .coaching-detail-body { padding-top: 16px; }
 @media (max-width: 900px) {
   .coaching-layout { grid-template-columns: 1fr; gap: 28px; }
