@@ -166,7 +166,7 @@ Dabei habe ich erfahren, dass fachliche Kompetenz allein nicht ausreicht, um den
 
 Auch die Auseinandersetzung mit der eigenen Persönlichkeit und dem eigenen Rollenverständnis gehört für mich zur Entwicklung als Führungskraft.
 
-Meine berufliche Erfahrung und meine Ausbildung zum Coach bilden die Grundlage meiner heutigen Arbeit.
+Meine berufliche Erfahrung und meine Ausbildung zum zertifizierten Coach (BDVT) bilden die Grundlage meiner heutigen Arbeit.
 
 Ich bringe Verständnis für betriebliche Zusammenhänge mit, ohne meine eigenen Erfahrungen zum Maßstab für Ihre Entscheidungen zu machen.
 
