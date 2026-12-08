@@ -28,3 +28,9 @@
   .coaching-detail { padding-block: 16px; }
   .coaching-detail summary h3 { font-size: 1.08rem; }
 }
+
+.coaching-process { display: grid; gap: 28px; }
+.coaching-process-step { padding-left: 24px; border-left: 2px solid var(--green); }
+.coaching-process-step h3 { margin-bottom: 12px; }
+.coaching-process-step p + p { margin-top: 16px; }
+.coaching-copy > .btn { margin-top: 28px; }
