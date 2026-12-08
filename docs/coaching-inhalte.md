@@ -58,7 +58,7 @@ Auch veränderte Aufgaben, Herausforderungen in der Zusammenarbeit oder die Frag
 
 ## Coaching mit Bezug zur Branche
 
-Meine langjährige berufliche Erfahrung in der Gesundheitswirtschaft, insbesondere in der Medizintechnik sowie in Industrie und Handel, bildet eine besondere Grundlage meiner Arbeit als Coach.
+Meine langjährige berufliche Erfahrung in der in der Medizintechnikindustrie und dem Medizintechnischen Handel, bildet eine besondere Grundlage meiner Arbeit als Coach.
 
 Ich kenne die Anforderungen an Führungskräfte und Nachwuchsführungskräfte in diesem Markt aus eigener Verantwortung. Dazu gehören komplexe Kundenbeziehungen, anspruchsvolle Entscheidungsprozesse und die Besonderheiten von Vertriebs- und Unternehmensorganisationen.
 
