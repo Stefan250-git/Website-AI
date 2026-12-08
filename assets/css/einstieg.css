@@ -10,7 +10,7 @@
 .portal-main { flex: 1; width: 100%; max-width: var(--max); display: grid; align-content: center; padding-block: 96px 120px; }
 .portal-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 96px); }
 .portal-choice { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; text-decoration: none; color: var(--navy); }
-.portal-choice h2 { font-size: clamp(2.6rem, 6.5vw, 5.6rem); line-height: 1.12; letter-spacing: -.015em; }
+.portal-choice h2, .coaching-intro h1 { font-size: clamp(2.6rem, 6.5vw, 5.6rem); line-height: 1.12; letter-spacing: -.015em; }
 .portal-choice p { margin-top: 28px; margin-bottom: 24px; font-size: 1.25rem; line-height: 1.7; color: var(--navy-80); }
 .portal-choice-link { display: inline-flex; align-items: center; gap: 24px; min-height: 44px; margin-top: auto; padding-block: 8px; color: var(--green); font-size: 1rem; font-weight: 600; }
 .portal-choice-link span { font-size: 22px; line-height: 1; }
@@ -25,14 +25,13 @@
 .portal-breadcrumb { display: flex; gap: 12px; font-size: 14px; color: var(--muted); }
 .portal-breadcrumb a { text-underline-offset: 4px; }
 .coaching-intro { max-width: none; padding-block: clamp(60px, 10vh, 120px); }
-.coaching-intro h1 { font-size: clamp(44px, 7vw, 76px); }
-.coaching-claim { margin-top: 24px; max-width: none; font-size: clamp(25px, 3.8vw, 40px); line-height: 1.4; color: var(--navy-80); }
+.coaching-claim { margin-top: 28px; max-width: none; font-size: 1.25rem; line-height: 1.7; color: var(--navy-80); }
 .coaching-intro .portal-contact { margin-top: 36px; }
 @media (max-width: 640px) {
   .portal-contact { padding-inline: 14px; }
   .portal-main { padding-block: 40px 56px; }
   .portal-choices { grid-template-columns: 1fr; gap: 52px; }
-  .portal-choice p { font-size: 1.12rem; margin-top: 20px; }
+  .portal-choice p, .coaching-claim { font-size: 1.12rem; margin-top: 20px; }
   .portal-footer-inner { align-items: flex-start; flex-direction: column; gap: 4px; }
 }
 
