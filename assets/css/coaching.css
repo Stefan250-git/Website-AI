@@ -1,30 +1,30 @@
 /* Nur Inhalte unterhalb des bestehenden Coachingbanners. Gemeinsames Designsystem unverändert. */
 .coaching-expanded { flex: 1; }
 .coaching-content { background: transparent; padding-bottom: 48px; }
-.coaching-section { padding: clamp(20px, 4vw, 40px) var(--gutter); background: transparent; scroll-margin-top: 16px; }
+.coaching-section { padding: clamp(16px, 2.4vw, 28px) var(--gutter); background: transparent; scroll-margin-top: 16px; }
 .coaching-section-neutral { background: transparent; }
 .coaching-section-soft { background: transparent; }
-.coaching-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; padding: clamp(24px, 4vw, 56px); background: rgba(255, 255, 255, .84); border: 1px solid rgba(255, 255, 255, .7); border-radius: var(--radius); box-shadow: var(--shadow); }
+.coaching-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start; padding: clamp(24px, 3vw, 40px); background: rgba(255, 255, 255, .84); border: 1px solid rgba(255, 255, 255, .7); border-radius: var(--radius); box-shadow: var(--shadow); }
 .coaching-section-heading h2 { overflow-wrap: normal; word-break: normal; hyphens: none; }
 .coaching-copy { min-width: 0; color: var(--muted); }
-.coaching-copy > * + *, .coaching-detail-body > * + * { margin-top: 20px; }
-.coaching-copy p, .coaching-copy li { max-width: none; }
+.coaching-copy > * + *, .coaching-detail-body > * + * { margin-top: 14px; }
+.coaching-copy p, .coaching-copy li { max-width: 90ch; }
 .coaching-copy ul { padding-left: 1.2em; }
-.coaching-copy li { color: var(--green); font-weight: 600; padding-block: 6px; }
-.coaching-copy li + li { margin-top: 12px; }
+.coaching-copy li { color: var(--green); font-weight: 600; padding-block: 3px; }
+.coaching-copy li + li { margin-top: 6px; }
 .coaching-detail-body { padding-top: 16px; }
 @media (max-width: 900px) {
-  .coaching-layout { grid-template-columns: 1fr; gap: 28px; }
+  .coaching-layout { grid-template-columns: 1fr; gap: 22px; }
 }
 
 
-.coaching-process { display: grid; gap: 28px; }
+.coaching-process { display: grid; gap: 22px; }
 .coaching-process-step { padding-left: 24px; border-left: 2px solid var(--green); }
-.coaching-process-step h3 { margin-bottom: 12px; }
-.coaching-process-step p + p { margin-top: 16px; }
+.coaching-process-step h3 { margin-bottom: 8px; }
+.coaching-process-step p + p { margin-top: 14px; }
 .coaching-copy > .btn { margin-top: 28px; }
 
-.coaching-contact-phone { margin-top: 28px; color: var(--navy); }
+.coaching-contact-phone { margin-top: 20px; color: var(--navy); }
 .coaching-contact-phone a { white-space: nowrap; text-underline-offset: 4px; }
 .coaching-contact-form { padding: 0; background: transparent; border-radius: 0; box-shadow: none; }
 .coaching-contact-form[hidden] { display: none; }
@@ -35,9 +35,9 @@
 @media (max-width: 600px) { .coaching-contact-form .form-grid { grid-template-columns: 1fr; } }
 
 /* Native Akkordeons: je Zielgruppen-, Themen- und FAQ-Gruppe ist höchstens ein Bereich offen. */
-.coaching-detail { padding-block: 20px; border-bottom: 1px solid var(--line); }
+.coaching-detail { padding-block: 12px; border-bottom: 1px solid var(--line); }
 .coaching-copy > .coaching-detail { margin-top: 0; }
-.coaching-copy > p + .coaching-detail { margin-top: 20px; }
+.coaching-copy > p + .coaching-detail { margin-top: 14px; }
 .coaching-detail summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 44px; cursor: pointer; list-style: none; color: var(--navy); }
 .coaching-detail summary::-webkit-details-marker { display: none; }
 .coaching-detail summary::after { content: "+"; flex: 0 0 24px; font-size: 24px; line-height: 1; text-align: center; color: var(--green); }

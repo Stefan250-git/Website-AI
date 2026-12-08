@@ -8,8 +8,10 @@ const original = execFileSync("git", ["show", baseline + ":coaching.html"], { en
 const normalize = text => text.replace(/\s+/g, " ").trim();
 const visible = text => normalize(text.replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">"));
 const fragment = (text, expression) => normalize(text.match(expression)?.[0] || "");
-assert.equal(fragment(html, /<header[\s\S]*?<\/header>/), fragment(original, /<header[\s\S]*?<\/header>/).replace('href="ki.html#kontakt"', 'href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt"'));
-assert.equal(fragment(html, /<section class="coaching-intro"[\s\S]*?<\/section>/), fragment(original, /<section class="coaching-intro"[\s\S]*?<\/section>/).replace('href="ki.html#kontakt"', 'href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt"'));
+const adaptedOriginal = original.replaceAll('class="portal-contact"', 'class="btn btn-primary portal-contact"').replaceAll('href="ki.html#kontakt"', 'href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt"');
+assert.equal(fragment(html, /<header[\s\S]*?<\/header>/), fragment(adaptedOriginal, /<header[\s\S]*?<\/header>/));
+assert.equal(fragment(html.replace(/<a class="coaching-more"[\s\S]*?<\/a>/, ""), /<section class="coaching-intro"[\s\S]*?<\/section>/), fragment(adaptedOriginal, /<section class="coaching-intro"[\s\S]*?<\/section>/));
+assert(html.includes('class="coaching-more" href="#coaching-anliegen"'));
 assert.equal(fragment(html, /<footer[\s\S]*?<\/footer>/), fragment(original, /<footer[\s\S]*?<\/footer>/));
 assert.equal(fragment(html, /<meta http-equiv="Content-Security-Policy"[^>]*>/), fragment(original, /<meta http-equiv="Content-Security-Policy"[^>]*>/));
 assert(html.includes('content="noindex, nofollow"'));
@@ -25,7 +27,7 @@ assert(!html.includes('href="ki.html#kontakt"'));
 
 // Coaching, Einstieg und der beauftragte gemeinsame Kontaktbereich sind zur Bearbeitung freigegeben.
 const oldFiles = execFileSync("git", ["ls-tree", "-r", "--name-only", "-z", baseline], { encoding: "utf8" }).split("\0").filter(Boolean);
-const frozenChanges = execFileSync("git", ["diff", "--name-only", baseline, "--", ...oldFiles.filter(file => !["coaching.html", "index.html", "assets/css/einstieg.css", "ki.html", "datenschutz.html", "assets/js/main.js", "assets/js/termine.js", "assets/js/coaching-kontakt.js"].includes(file))], { encoding: "utf8" });
+const frozenChanges = execFileSync("git", ["diff", "--name-only", baseline, "--", ...oldFiles.filter(file => !["coaching.html", "index.html", "assets/css/einstieg.css", "assets/js/einstieg.js", "ki.html", "datenschutz.html", "assets/js/main.js", "assets/js/termine.js", "assets/js/coaching-kontakt.js"].includes(file))], { encoding: "utf8" });
 assert.equal(frozenChanges.trim(), "", "Unexpected changes outside the coaching page: " + frozenChanges);
 
 // Inhaltliche Vollständigkeit gegen die verbindliche, lokal gesicherte Quelle.

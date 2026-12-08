@@ -8,9 +8,7 @@ Bestehender Bannerclaim, unverändert:
 
 ## Was beschäftigt Sie gerade?
 
-Nicht immer lassen sich berufliche oder persönliche Fragen mit den bisherigen Erfahrungen beantworten. Manchmal verändern sich die Rahmenbedingungen, manchmal die eigenen Vorstellungen davon, was wichtig ist.
-
-Coaching bietet Ihnen die Möglichkeit, Ihre Situation mit etwas Abstand zu betrachten und herauszufinden, was sich für Sie verändern soll.
+Berufliche oder persönliche Fragen lassen sich nicht immer mit bisherigen Erfahrungen beantworten. Coaching bietet Raum, Ihre Situation mit Abstand zu betrachten und herauszufinden, was sich verändern soll.
 
 Vielleicht beschäftigen Sie Fragen wie diese:
 
@@ -26,7 +24,7 @@ Nicht jede Frage muss bereits klar formuliert sein, um Gegenstand eines Coaching
 
 ## Für wen?
 
-Mein Angebot richtet sich an Menschen, die sich mit ihrer beruflichen oder persönlichen Entwicklung auseinandersetzen möchten. Ein besonderer Schwerpunkt liegt auf Führungskräften und Menschen, die sich auf eine Führungsaufgabe vorbereiten, insbesondere in kleinen und mittelständischen Unternehmen.
+Mein Coaching richtet sich an Menschen, die sich beruflich oder persönlich weiterentwickeln möchten. Ein Schwerpunkt liegt auf Führungskräften und angehenden Führungskräften in kleinen und mittelständischen Unternehmen.
 
 ### Führungskräfte
 
@@ -36,37 +34,27 @@ Im Coaching können Sie Ihre Rolle reflektieren und sich damit auseinandersetzen
 
 ### Nachwuchsführungskräfte
 
-Der Wechsel in eine Führungsposition bringt Veränderungen mit sich, auf die fachliche Erfahrung allein nicht immer vorbereitet.
-
-Insbesondere der Übergang vom Kollegen zur Führungskraft wirft Fragen auf, für die es keine allgemeingültigen Antworten gibt.
+Der Wechsel in eine Führungsposition bringt Veränderungen mit sich, auf die fachliche Erfahrung allein nicht immer vorbereitet. Insbesondere der Übergang vom Kollegen zur Führungskraft wirft Fragen auf, für die es keine allgemeingültigen Antworten gibt.
 
 Coaching kann Sie dabei begleiten, ein eigenes Führungsverständnis zu entwickeln und sich bewusst mit den Anforderungen Ihrer neuen Rolle auseinanderzusetzen.
 
 ### Unternehmer und Geschäftsführende
 
-In kleinen und mittelständischen Unternehmen sind operative Aufgaben und unternehmerische Verantwortung häufig eng miteinander verbunden.
-
-Dadurch bleibt im Alltag wenig Gelegenheit, die eigene Situation außerhalb des unmittelbaren Handlungsdrucks zu betrachten.
+In kleinen und mittelständischen Unternehmen sind operative Aufgaben und unternehmerische Verantwortung häufig eng miteinander verbunden. Dadurch bleibt im Alltag wenig Gelegenheit, die eigene Situation außerhalb des unmittelbaren Handlungsdrucks zu betrachten.
 
 Coaching bietet Ihnen einen vertraulichen Rahmen, um sich mit Ihrer Rolle und den damit verbundenen persönlichen Fragestellungen auseinanderzusetzen.
 
 ### Fachkräfte
 
-Berufliche Entwicklung ist nicht zwangsläufig mit einer Führungsposition verbunden.
-
-Auch veränderte Aufgaben, Herausforderungen in der Zusammenarbeit oder die Frage nach der eigenen beruflichen Zukunft können Anlass für ein Coaching sein.
+Berufliche Entwicklung ist nicht zwangsläufig mit einer Führungsposition verbunden. Auch veränderte Aufgaben, Herausforderungen in der Zusammenarbeit oder die Frage nach der eigenen beruflichen Zukunft können Anlass für ein Coaching sein.
 
 ## Coaching mit Bezug zur Branche
 
-Meine langjährige berufliche Erfahrung in der in der Medizintechnikindustrie und dem Medizintechnischen Handel, bildet eine besondere Grundlage meiner Arbeit als Coach.
+Meine langjährige berufliche Erfahrung in der Medizintechnikindustrie und im medizintechnischen Handel bildet eine besondere Grundlage meiner Arbeit als Coach.
 
-Ich kenne die Anforderungen an Führungskräfte und Nachwuchsführungskräfte in diesem Markt aus eigener Verantwortung. Dazu gehören komplexe Kundenbeziehungen, anspruchsvolle Entscheidungsprozesse und die Besonderheiten von Vertriebs- und Unternehmensorganisationen.
+Aus eigener Verantwortung kenne ich komplexe Kundenbeziehungen, anspruchsvolle Entscheidungsprozesse und die Anforderungen an Führungskräfte und angehende Führungskräfte in diesem Markt. Das erleichtert es mir, Ihr berufliches Umfeld und die damit verbundenen Herausforderungen einzuordnen.
 
-Diese Branchenkenntnis ermöglicht es mir, berufliche Zusammenhänge und die damit verbundenen persönlichen Herausforderungen einzuordnen, ohne dass Sie mir zunächst Ihr gesamtes Arbeitsumfeld erklären müssen.
-
-Gleichzeitig sind die grundlegenden Fragen von Führung nicht an eine bestimmte Branche gebunden. Meine Erfahrungen in der Führung von Menschen und in der Entwicklung von Organisationen bilden deshalb auch eine fundierte Basis für das Coaching von Führungskräften außerhalb der Gesundheitswirtschaft.
-
-Im Mittelpunkt stehen dabei nicht meine Erfahrungen, sondern Ihre individuelle Situation und die Antworten, die Sie für sich entwickeln.
+Mein Coaching steht auch Führungskräften außerhalb der Gesundheitswirtschaft offen. Im Mittelpunkt stehen Ihre individuelle Situation und die Antworten, die Sie für sich entwickeln.
 
 ## Woran wir gemeinsam arbeiten können
 
@@ -138,37 +126,21 @@ Mögliche Anlässe sind:
 - Herausforderungen in der Zusammenarbeit
 - Reflexion der eigenen Rolle im Unternehmen
 
-Bei einem durch das Unternehmen beauftragten Coaching werden die Erwartungen der Beteiligten, die Freiwilligkeit der Teilnahme und der Umgang mit vertraulichen Informationen vor Beginn geklärt.
-
-Das Coaching bleibt auf die Person und ihr individuelles Anliegen ausgerichtet.
+Bei einem durch das Unternehmen beauftragten Coaching werden die Erwartungen der Beteiligten, die Freiwilligkeit der Teilnahme und der Umgang mit vertraulichen Informationen vor Beginn geklärt. Das Coaching bleibt auf die Person und ihr individuelles Anliegen ausgerichtet.
 
 ## Mein Verständnis von Coaching
 
-Ich verstehe Coaching als einen partnerschaftlichen Prozess, in dem Sie sich mit Ihren eigenen Fragen auseinandersetzen können.
+Im Coaching betrachten wir Ihre Fragen und Ihre Situation aus unterschiedlichen Perspektiven. Ich begleite Sie dabei, eigene Antworten zu entwickeln und bisherige Überzeugungen zu hinterfragen. Dabei nehmen wir uns die Zeit, die eigentliche Frage zu verstehen.
 
-Meine Aufgabe besteht nicht darin, Ihnen vorzugeben, wie Sie handeln oder entscheiden sollen. Vielmehr begleite ich Sie dabei, Ihre Situation aus anderen Perspektiven zu betrachten und möglicherweise auch Überzeugungen zu hinterfragen, die Ihr bisheriges Handeln beeinflussen.
-
-Dabei kommt es nicht darauf an, möglichst schnell eine Antwort zu finden.
-
-Mitunter ist es zunächst wichtiger, die eigentliche Frage zu verstehen.
-
-Welche Erkenntnisse Sie aus dem Coaching mitnehmen und welche Veränderungen Sie daraus ableiten, entscheiden Sie selbst.
-
-Ein respektvoller Umgang auf Augenhöhe ist für mich ebenso selbstverständlich wie die vereinbarte Vertraulichkeit unserer Gespräche.
+Welche Entscheidungen und Veränderungen Sie daraus ableiten, bestimmen Sie selbst. Wir arbeiten auf Augenhöhe und vereinbaren den vertraulichen Rahmen unserer Gespräche.
 
 ## Was ich aus der Praxis mitbringe
 
-Meine berufliche Laufbahn war über viele Jahre von Führungsverantwortung in der Gesundheitswirtschaft geprägt.
+Meine berufliche Laufbahn war über viele Jahre von Führungsverantwortung in der Gesundheitswirtschaft geprägt. Ich habe Mitarbeitende und Führungskräfte geführt, Vertriebsorganisationen aufgebaut und organisatorische Veränderungen in mittelständischen sowie international tätigen Unternehmen mitgestaltet.
 
-Ich habe Mitarbeitende und Führungskräfte geführt, Vertriebsorganisationen aufgebaut und organisatorische Veränderungen in mittelständischen sowie international tätigen Unternehmen mitgestaltet.
+Dabei habe ich erfahren, dass fachliche Kompetenz allein nicht ausreicht, um den unterschiedlichen Anforderungen an Führung gerecht zu werden. Auch die Auseinandersetzung mit der eigenen Persönlichkeit und dem eigenen Rollenverständnis gehört für mich zur Entwicklung als Führungskraft.
 
-Dabei habe ich erfahren, dass fachliche Kompetenz allein nicht ausreicht, um den unterschiedlichen Anforderungen an Führung gerecht zu werden.
-
-Auch die Auseinandersetzung mit der eigenen Persönlichkeit und dem eigenen Rollenverständnis gehört für mich zur Entwicklung als Führungskraft.
-
-Meine berufliche Erfahrung und meine Ausbildung zum zertifizierten Coach (BDVT) bilden die Grundlage meiner heutigen Arbeit.
-
-Ich bringe Verständnis für betriebliche Zusammenhänge mit, ohne meine eigenen Erfahrungen zum Maßstab für Ihre Entscheidungen zu machen.
+Meine berufliche Erfahrung und meine Ausbildung zum zertifizierten Coach (BDVT) bilden die Grundlage meiner heutigen Arbeit. Ich bringe Verständnis für betriebliche Zusammenhänge mit, ohne meine eigenen Erfahrungen zum Maßstab für Ihre Entscheidungen zu machen.
 
 ## Wie wir miteinander arbeiten
 
@@ -182,9 +154,7 @@ Gemeinsam arbeiten wir heraus, womit Sie sich im Coaching beschäftigen möchten
 
 ### Die gemeinsame Arbeit
 
-Abhängig von Ihrem Anliegen kommen geeignete Coachingmethoden zum Einsatz.
-
-Durch gezielte Fragen und die gemeinsame Reflexion Ihrer Situation können sich neue Sichtweisen ergeben. Dabei orientiert sich das Vorgehen an Ihnen und nicht an einem festgelegten Programm.
+Abhängig von Ihrem Anliegen kommen geeignete Coachingmethoden zum Einsatz. Durch gezielte Fragen und die gemeinsame Reflexion Ihrer Situation können sich neue Sichtweisen ergeben. Dabei orientiert sich das Vorgehen an Ihnen und nicht an einem festgelegten Programm.
 
 ### Was Sie mitnehmen
 
@@ -224,11 +194,11 @@ Führung und persönliche Entwicklung sind branchenübergreifende Themen.
 
 Nein. Coaching dient der persönlichen und beruflichen Reflexion und Entwicklung. Es beinhaltet keine Diagnostik oder Behandlung von Erkrankungen und ersetzt keine medizinische oder psychotherapeutische Behandlung.
 
-## Ein erstes Gespräch
+## Kontakt.
 
-Vielleicht gibt es eine Situation, die Sie schon länger beschäftigt, oder eine berufliche Entscheidung, die Ihnen schwerfällt.
+Vielleicht gibt es eine Situation, die Sie schon länger beschäftigt, oder eine berufliche Entscheidung, die Ihnen schwerfällt. In einem unverbindlichen Gespräch können wir gemeinsam herausfinden, ob Coaching für Ihr Anliegen der passende Rahmen ist.
 
-In einem unverbindlichen Gespräch können wir gemeinsam herausfinden, ob Coaching für Ihr Anliegen der passende Rahmen ist.
+Im gemeinsamen Kontaktbereich für Coaching und KI ist Coaching bereits für Sie ausgewählt. Ein kurzer Hinweis genügt; persönliche Einzelheiten besprechen wir im Gespräch.
 
 **Button: Kennenlerngespräch anfragen**
 

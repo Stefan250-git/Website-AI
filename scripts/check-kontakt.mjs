@@ -171,5 +171,25 @@ for (const ok of [true, false]) {
   assert(post.nodes["form-status"].textContent.includes(ok ? "Abstimmung Ihres Wunschtermins" : "Eingaben bleiben erhalten"));
 }
 assert.equal(fixture({ email: "test@example.invalid" }, "?thema=unbekannt").fields.topic.value, "");
+// Regression: einstieg.js darf die Coaching-Vorauswahl oder Zielversion nicht überschreiben.
+function entryLink(search, href, hash = "") {
+  const link = { href, getAttribute() { return href; } };
+  const location = { href: "https://example.invalid/coaching.html" + search + hash, search, hash, replace(value) { this.redirect = value; } };
+  vm.runInNewContext(fs.readFileSync("assets/js/einstieg.js", "utf8"), {
+    URL, URLSearchParams,
+    window: { location, addEventListener() {} },
+    document: { getElementById(id) { return id === "coaching-anliegen"; }, querySelectorAll() { return [link]; } }
+  });
+  return { link, location };
+}
+const preserved = new URL(entryLink("?v=20261208-2&thema=unternehmen&preview=1", "ki.html?thema=coaching&v=kontakt-1#kontakt").link.href);
+assert.equal(preserved.searchParams.get("thema"), "coaching");
+assert.equal(preserved.searchParams.get("v"), "kontakt-1");
+assert.equal(preserved.searchParams.get("preview"), "1");
+assert.equal(preserved.hash, "#kontakt");
+assert.equal(new URL(entryLink("?preview=1", "ki.html#kontakt").link.href).searchParams.get("preview"), "1");
+assert.equal(entryLink("", "ki.html?thema=coaching#kontakt").link.href, "ki.html?thema=coaching#kontakt");
+assert.equal(entryLink("?preview=1", "ki.html", "#unternehmen").location.redirect, "ki.html?preview=1#unternehmen");
+assert.equal(entryLink("?preview=1", "ki.html", "#coaching-anliegen").location.redirect, undefined);
 for (const file of ["assets/js/kontakt.js", "assets/js/main.js", "assets/js/termine.js"]) execFileSync(process.execPath, ["--check", file]);
 console.log("PASS: Kontaktziele, ARIA, KI-Bestandsschutz, Vorauswahl, sparsame Pflichtfelder, Rückruf, KI-Anhang, fehlende Konfiguration sowie E-Mail-/POST-Erfolg und -Fehler ohne echten Versand.");
