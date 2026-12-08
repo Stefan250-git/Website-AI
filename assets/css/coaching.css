@@ -1,0 +1,30 @@
+/* Nur Inhalte unterhalb des bestehenden Coachingbanners. Gemeinsames Designsystem unverändert. */
+.coaching-expanded { flex: 1; }
+.coaching-content { background: var(--white); }
+.coaching-section { padding-block: var(--section); background: var(--white); scroll-margin-top: 96px; }
+.coaching-section-neutral { background: var(--bg); }
+.coaching-section-soft { background: var(--green-soft); }
+.coaching-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.coaching-section-heading h2 { overflow-wrap: break-word; hyphens: auto; }
+.coaching-copy { min-width: 0; color: var(--muted); }
+.coaching-copy > * + *, .coaching-detail-body > * + * { margin-top: 20px; }
+.coaching-copy p, .coaching-copy li { max-width: 72ch; }
+.coaching-copy ul { padding-left: 1.2em; }
+.coaching-copy li + li { margin-top: 10px; }
+.coaching-detail { padding-block: 20px; border-bottom: 1px solid var(--line); }
+.coaching-copy > .coaching-detail { margin-top: 0; }
+.coaching-copy > p + .coaching-detail { margin-top: 20px; }
+.coaching-detail summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 44px; cursor: pointer; list-style: none; color: var(--navy); }
+.coaching-detail summary::-webkit-details-marker { display: none; }
+.coaching-detail summary::after { content: "+"; flex: 0 0 24px; font-size: 24px; line-height: 1; text-align: center; color: var(--green); }
+.coaching-detail[open] > summary::after { content: "−"; }
+.coaching-detail summary h3 { font-size: 1.2rem; line-height: 1.45; }
+.coaching-detail-body { padding-top: 16px; }
+.coaching-detail summary:hover h3 { color: var(--green-dark); }
+@media (max-width: 900px) {
+  .coaching-layout { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 600px) {
+  .coaching-detail { padding-block: 16px; }
+  .coaching-detail summary h3 { font-size: 1.08rem; }
+}
