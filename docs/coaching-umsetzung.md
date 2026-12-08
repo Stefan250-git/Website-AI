@@ -18,7 +18,7 @@ Stand: 08.12.2026, Europe/Berlin. Nur lokale Entwicklung; kein Merge und kein Pu
 4. Coachingkontakt innerhalb der vorhandenen Konfiguration ermöglichen; keine zusätzlichen Dienste.
 5. Inhalt, Funktion, Darstellung und rechtliche Freigabepunkte prüfen und Abschlussbericht erstellen.
 
-Vor jeder folgenden Entwicklungsstufe wird ein weiterer Dateisnapshot angelegt. Jeder Commit kann einzeln mit git revert zurückgenommen werden; abhängige Stufen sollten in umgekehrter Reihenfolge zurückgenommen werden. main bleibt unverändert.
+Die Vollsicherung entstand vor der ersten Bearbeitung. Zusätzlich liegen Dateisnapshots vor Stufe 3, 4 und 5 im selben temporären Ordner; vor Stufe 2 standen Vollsicherung und Commit der ersten Stufe bereit. Jeder Commit kann einzeln mit git revert zurückgenommen werden; abhängige Stufen sollten in umgekehrter Reihenfolge zurückgenommen werden. main bleibt unverändert.
 
 ## Bestandsaufnahme
 
@@ -31,7 +31,7 @@ Vor jeder folgenden Entwicklungsstufe wird ein weiterer Dateisnapshot angelegt. 
 
 ## Freigaben vor einer späteren Veröffentlichung
 
-- Empfangsadresse oder bestehender Formular-Endpunkt bestätigen; keine Adresse erfinden.
+- Empfangsadresse oder bestehenden Formular-Endpunkt später eintragen. Rückmeldung des Auftraggebers am 08.12.2026: „Emailadresse stelle ich später ein!“ Bis dahin wird nur der bestehende Telefonkontakt angeboten, das vorbereitete Formular bleibt verborgen.
 - Coachingabschluss, genaue Abschlussbezeichnung und Recht zur Verwendung des vorhandenen Zertifikats bestätigen.
 - Impressums-E-Mail vervollständigen und Anschrift, Tätigkeitsangaben sowie gegebenenfalls zusätzliche berufs-/steuerrechtliche Angaben bestätigen.
 - Datenschutzhinweise mit dem tatsächlichen Kontaktverfahren, Verantwortlichen, Empfängern, Aufbewahrung und gegebenenfalls AV-Verträgen abgleichen. Gesundheitsdaten werden im Kontaktformular nicht angefordert.
@@ -44,3 +44,5 @@ Vor jeder folgenden Entwicklungsstufe wird ein weiterer Dateisnapshot angelegt. 
 - DSGVO, insbesondere Art. 5, 6, 9 und 13: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679
 
 Die Quellen werden für den Abgleich von Informationspflichten und Datenverarbeitung genutzt; sie bestätigen keine Rechtskonformität dieses Angebots.
+
+Die abschließenden Ergebnisse stehen in [coaching-pruefbericht.md](coaching-pruefbericht.md). Die Rechtsprüfung nutzt zusätzlich die geöffnete behördliche Erläuterung: https://www.datenschutz.sachsen.de/informationspflichten.html. Der direkte EUR-Lex-Zugriff war gesperrt.
