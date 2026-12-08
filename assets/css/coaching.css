@@ -34,3 +34,13 @@
 .coaching-process-step h3 { margin-bottom: 12px; }
 .coaching-process-step p + p { margin-top: 16px; }
 .coaching-copy > .btn { margin-top: 28px; }
+
+.coaching-contact-phone { margin-top: 28px; color: var(--navy); }
+.coaching-contact-phone a { white-space: nowrap; text-underline-offset: 4px; }
+.coaching-contact-form { padding: clamp(20px, 3vw, 40px); }
+.coaching-contact-form[hidden] { display: none; }
+.coaching-contact-form .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.coaching-contact-form .checkbox label { font-size: .95rem; line-height: 1.6; }
+.coaching-field-hint { margin-top: 12px; color: var(--muted); font-size: .9rem; }
+.coaching-contact-form .field { min-width: 0; }
+@media (max-width: 600px) { .coaching-contact-form .form-grid { grid-template-columns: 1fr; } }
