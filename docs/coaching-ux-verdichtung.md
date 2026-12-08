@@ -33,3 +33,7 @@ Gesamturteil: Umsetzung im automatisiert und am Desktop geprüften Umfang erfül
 - Eine mobile Viewportgröße konnte in dieser Runde nicht zuverlässig eingestellt werden. Deshalb keine Behauptung einer geprüften mobilen Darstellung. Die vorhandenen mobilen Regeln wurden im Quellcode kontrolliert.
 
 Vorheriger Stand für Rücksprünge: Git-Commit `ca498a9`; zusätzliche betroffene Dateisicherung im lokalen TEMP-Verzeichnis vor Beginn der Änderungen angelegt.
+
+## Nachkorrektur: volle Textbreite
+
+Auf ausdrücklichen Nutzerwunsch wurde die Begrenzung auf 90ch wieder entfernt. Absätze und Aufzählungen nutzen die verfügbare Breite innerhalb der weißen Felder. Zeilen brechen abhängig von der Fensterbreite natürlich um; es werden keine festen Umbrüche oder erzwungenen einzeiligen Absätze eingeführt. Die verdichteten vertikalen Abstände bleiben erhalten. Stylesheet-Version 9, Startseitenlink `coaching-ux-2`.

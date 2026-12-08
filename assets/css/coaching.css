@@ -8,7 +8,7 @@
 .coaching-section-heading h2 { overflow-wrap: normal; word-break: normal; hyphens: none; }
 .coaching-copy { min-width: 0; color: var(--muted); }
 .coaching-copy > * + *, .coaching-detail-body > * + * { margin-top: 14px; }
-.coaching-copy p, .coaching-copy li { max-width: 90ch; }
+.coaching-copy p, .coaching-copy li { max-width: none; }
 .coaching-copy ul { padding-left: 1.2em; }
 .coaching-copy li { color: var(--green); font-weight: 600; padding-block: 3px; }
 .coaching-copy li + li { margin-top: 6px; }
