@@ -10,7 +10,7 @@ Technische und redaktionelle Umsetzung abgeschlossen; vollständige Abnahme offe
 
 | Datei | Änderung |
 |---|---|
-| [coaching.html](../coaching.html) | Alle gelieferten Themen unterhalb des vorhandenen Banners, native Akkordeons, FAQ und eigener Coachingkontakt. |
+| [coaching.html](../coaching.html) | Alle gelieferten Themen unterhalb des vorhandenen Banners, durchgehender Textfluss, FAQ und eigener Coachingkontakt. |
 | [coaching.css](../assets/css/coaching.css) | Ausschließlich neue Coachinginhalte; vorhandene CI-Variablen, H2-Typografie und Breakpoints. |
 | [coaching-kontakt.js](../assets/js/coaching-kontakt.js) | Nutzt SITE_CONFIG.contact und dieselben Transportarten wie der KI-Kontakt. Keine neuen Dienste und kein Browser-Speicher. |
 | [check-coaching.mjs](../scripts/check-coaching.mjs) | Wiederholbare Inhalts-, Bestands-, Sicherheits-, Link- und Kontaktprüfung ohne externen Versand. Aufruf: node scripts/check-coaching.mjs. |
@@ -26,13 +26,13 @@ Technische und redaktionelle Umsetzung abgeschlossen; vollständige Abnahme offe
 - Bestandsschutz: Header-/Logo-Markup, Banner und Footer mit dem Ausgangsstand verglichen. Nur die beiden Kontaktziele im Header/Banner führen jetzt auf #coaching-kontakt. Gemeinsame Stile, Hintergrunddatei, Zertifikat, Zertifikats-Skript, KI-Dateien und bestehende Kontaktkonfiguration sind über Git unverändert nachgewiesen. Das ist ein Quellstandvergleich; ein erneuter KI-Laufzeittest wurde nicht durchgeführt.
 - Sicherheit und Verlinkung: CSP unverändert, noindex/nofollow erhalten, keine Inline-Skripte oder Ereignisattribute ergänzt. 19 lokale Link-/Dateiziele sowie IDs, Formularlabels, ARIA- und Popover-Verweise geprüft. Syntax aller in Coaching eingebundenen JavaScript-Dateien geprüft.
 - Kontakt, isolierte Ausführung: Ohne Konfiguration bleibt das Formular verborgen und der bestehende Telefonkontakt sichtbar. Fehlerhafte Pflichtfelder verhindern das Vorbereiten/Senden und setzen den Fokus auf das erste Fehlerfeld. E-Mail-Modus erzeugt die Coaching-Betreffzeile und erklärt ausdrücklich, dass noch nichts versendet wurde. Simulierte HTTP-Erfolgs- und Fehlerantworten getestet: nur Erfolg setzt das Formular zurück; Fehler erhält Eingaben. Keine KI-Checkdaten oder Termine werden angehängt. Es gab keinen echten Versand, keine echte E-Mail-Navigation und keinen Telefonanruf.
-- Barrierearme Grundlage: Semantische Abschnitte, H2/H3, native details/summary, beschriftete Felder, Pflichtfeldhinweise, Fokusregeln und Live-Status vorhanden. Keine vollständige WCAG-/Screenreader-Abnahme behauptet.
+- Barrierearme Grundlage: Semantische Abschnitte, H2/H3, direkt sichtbare Artikel ohne Aufklappzwang, beschriftete Felder, Pflichtfeldhinweise, Fokusregeln und Live-Status vorhanden. Keine vollständige WCAG-/Screenreader-Abnahme behauptet.
 
 ## Nicht durchführbare Prüfungen
 
 Die visuelle Prüfung der lokalen Seite über Microsoft Edge wurde versucht. Der Browserzugriff über die Browser-Schnittstelle war nicht verfügbar; die native Interaktion endete mit Zeitüberschreitungen und der Meldung, dass das Fenster minimiert sei. Auch der Wiederanlauf über die dokumentierte App-Funktion lief in eine Zeitüberschreitung.
 
-Damit nicht geprüft: tatsächliche Darstellung des fertigen Inhalts auf Desktop und Mobilgeräten, reale Umbrüche und Überlagerungen, tatsächliche Tastaturbedienung/Screenreader-Ausgabe und die Zertifikats-Vergrößerung in der erweiterten Seite. Vor Abnahme sind mindestens 320, 390, 768 und 1440 Pixel sowie alle Akkordeons und der Kontaktanker anzusehen. Die unveränderten Dateien und die statischen Zugänglichkeitsprüfungen ersetzen diese Sichtprüfung nicht.
+Damit nicht geprüft: tatsächliche Darstellung des fertigen Inhalts auf Desktop und Mobilgeräten, reale Umbrüche und Überlagerungen, tatsächliche Tastaturbedienung/Screenreader-Ausgabe und die Zertifikats-Vergrößerung in der erweiterten Seite. Vor Abnahme sind mindestens 320, 390, 768 und 1440 Pixel sowie alle Textabschnitte und der Kontaktanker anzusehen. Die unveränderten Dateien und die statischen Zugänglichkeitsprüfungen ersetzen diese Sichtprüfung nicht.
 
 ## Offene Befunde und Freigaben
 
@@ -42,7 +42,7 @@ Damit nicht geprüft: tatsächliche Darstellung des fertigen Inhalts auf Desktop
 | QA-002 | P1 / fehlender Nachweis | coaching.html: Aussage zur Coachingausbildung und vorhandenes Badge stammen aus dem Auftrag. Ein Abschlussdokument wurde nicht geprüft. | Tatsächlichen Abschluss, Bezeichnung und Badge-Nutzungsrecht vor Veröffentlichung bestätigen. Keine weiteren Qualifikationen ergänzt. | Freigabe offen |
 | QA-003 | P1 / nachgewiesen | impressum.html: E-Mail-Platzhalter DEINE-EMAIL@ADRESSE.DE. § 5 DDG nennt die elektronische Postadresse ausdrücklich. | E-Mail-Adresse einsetzen; tatsächliche Anbieter-/Tätigkeitsangaben und gegebenenfalls zusätzliche Angaben fachlich prüfen. Keine neuen Berufs- oder Registerpflichten pauschal behaupten. | Vor Veröffentlichung zu vervollständigen |
 | QA-004 | P1 / nachgewiesen | datenschutz.html: offene Verantwortlichen-/Empfängerangaben und alternative Versandbeschreibungen. Coaching wird noch nicht ausdrücklich als Anfragezweck benannt. | Coachinganfragen ergänzen und mit dem tatsächlichen Verfahren abgleichen: Zweck, Rechtsgrundlage, Empfänger, Speicherung/Löschung, Rechte und gegebenenfalls Auftragsverarbeitung. Den Hinweis auf KI-Checkdaten nicht auf das Coachingformular übertragen. Rechtliche Prüfung erforderlich. | Freigabe offen; globale Seite bewusst nicht verändert |
-| QA-005 | P1 / nicht geprüft | Fertige lokale Desktop-/Mobilansicht und Interaktionen. Browserwerkzeug konnte den Test nicht abschließen. | Sichtprüfung der genannten Größen, Akkordeons, Kontaktanker und Zertifikatsansicht; Befunde danach gegebenenfalls korrigieren. | Abnahme offen |
+| QA-005 | P1 / nicht geprüft | Fertige lokale Desktop-/Mobilansicht und Interaktionen. Browserwerkzeug konnte den Test nicht abschließen. | Sichtprüfung der genannten Größen, Textabschnitte, Kontaktanker und Zertifikatsansicht; Befunde danach gegebenenfalls korrigieren. | Abnahme offen |
 
 Die P1-Einstufungen betreffen eine spätere verlässliche Veröffentlichung, nicht einen nachgewiesenen Fehler der neuen Inhalte. noindex bleibt erhalten; es wird keine rechtliche Freigabe erteilt.
 
@@ -62,6 +62,13 @@ Gelesene Quellen am 08.12.2026: [§ 5 DDG](https://www.gesetze-im-internet.de/dd
 | 2 | aaeaf41 | Anliegen, Zielgruppen und berufliche Themen |
 | 3 | b71c842 | Haltung, Erfahrung, Zusammenarbeit und FAQ |
 | 4 | b2b1eeb | Coachingkontakt über vorhandene Konfiguration |
-| 5 | HEAD dieses Berichtsstands | Prüfskript, Abschlussprüfung und Bericht; konkrete Commit-ID im abschließenden Chatbericht |
+| 5 | 80f9ec8 | Prüfskript, Abschlussprüfung und Bericht |
 
 Jede Entwicklungsstufe ist separat rücknehmbar. Abhängige Änderungen in umgekehrter Reihenfolge mit git revert zurücknehmen. main bleibt auf 5d01c74. Nicht versionierte IDE-Notizen wurden nicht verändert.
+## Nachtrag: Textfluss über feststehendem Hintergrund
+
+Auf Wunsch vom 08.12.2026 laufen alle Coachingtexte direkt sichtbar über dem bestehenden Lounge-Hintergrund. Die bisher 16 aufklappbaren Zielgruppen-, Themen- und FAQ-Bereiche sind jetzt offene Textabschnitte. Der Hintergrund bleibt über die unveränderte feste Ebene in einstieg.css stehen. Deckende Abschnittsfarben entfallen; weiße Frames mit 84 Prozent Deckkraft halten den Text lesbar und lassen das Bild durchscheinen. Kein zusätzlicher Weichzeichner auf den Frames. Banner, Header, Footer und Zertifikatsfunktion bleiben erhalten.
+
+Rücksprungpunkt vor dieser Änderung: coaching-ausbau-stand-2026-12-08 (80f9ec8). Zusätzliche Sicherung: C:/Users/Hansen/AppData/Local/Temp/Website-AI-Coaching-vor-textfluss-20261208-151442.zip. Die bisherigen Freigabe- und Prüfgrenzen gelten weiterhin.
+
+Die automatisierten Inhalts-, Bestands- und Kontaktprüfungen wurden nach der Flow-Änderung erneut bestanden. Zusätzlich wird geprüft, dass kein Coachingtext mehr in einem details-Element verborgen ist. Der erneute Browserversuch wurde durch das Werkzeug wegen nicht sicher erkannter aktiver URL beendet; das tatsächliche Scrollverhalten und die finale Desktop-/Mobilansicht sind weiterhin nicht visuell abgenommen.
