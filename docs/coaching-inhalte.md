@@ -56,7 +56,7 @@ Berufliche Entwicklung ist nicht zwangsläufig mit einer Führungsposition verbu
 
 Auch veränderte Aufgaben, Herausforderungen in der Zusammenarbeit oder die Frage nach der eigenen beruflichen Zukunft können Anlass für ein Coaching sein.
 
-## Coaching mit Branchenbezug
+## Coaching mit Bezug zur Branche
 
 Meine langjährige berufliche Erfahrung in der Gesundheitswirtschaft, insbesondere in der Medizintechnik sowie in Industrie und Handel, bildet eine besondere Grundlage meiner Arbeit als Coach.
 
