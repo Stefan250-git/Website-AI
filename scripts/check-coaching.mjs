@@ -18,8 +18,10 @@ assert.equal((html.match(/<h1\b/g) || []).length, 1);
 assert(!/<h[123][^>]*>\s*\d+[.)]/.test(html));
 assert(!/\son[a-z]+\s*=/i.test(html));
 assert(!html.includes("**Button:"));
-assert(!/<details\b/.test(html), "Coaching texts must be directly visible in the flow");
-assert.equal((html.match(/class="coaching-flow-item"/g) || []).length, 16);
+assert.equal((html.match(/<details class="coaching-detail"/g) || []).length, 16);
+assert.equal((html.match(/name="coaching-zielgruppen"/g) || []).length, 4);
+assert.equal((html.match(/name="coaching-themen"/g) || []).length, 6);
+assert.equal((html.match(/name="coaching-faq"/g) || []).length, 6);
 assert(!html.includes('href="ki.html#kontakt"'));
 
 // Alle vorhandenen Projektdateien außer der Coachingseite bleiben unverändert (Git-Zeilenenden beachten).
