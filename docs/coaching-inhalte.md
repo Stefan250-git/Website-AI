@@ -24,7 +24,7 @@ Vielleicht beschäftigen Sie Fragen wie diese:
 
 Nicht jede Frage muss bereits klar formuliert sein, um Gegenstand eines Coachings werden zu können.
 
-## Für wen ist Coaching gedacht?
+## Für wen?
 
 Mein Angebot richtet sich an Menschen, die sich mit ihrer beruflichen oder persönlichen Entwicklung auseinandersetzen möchten. Ein besonderer Schwerpunkt liegt auf Führungskräften und Menschen, die sich auf eine Führungsaufgabe vorbereiten, insbesondere in kleinen und mittelständischen Unternehmen.
 
