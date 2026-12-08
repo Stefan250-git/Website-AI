@@ -27,18 +27,17 @@
   <script src="assets/js/einstieg.js?v=1" defer></script>
   <script src="assets/js/coaching-zertifikat.js?v=1" defer></script>
   <script src="assets/js/config.js?v=17" defer></script>
-  <script src="assets/js/coaching-kontakt.js?v=1" defer></script>
 </head>
 <body class="portal-page coaching-page portal-home">
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <header class="site-header"><div class="container header-inner"><a class="logo" href="index.html" aria-label="Stefan Hansen – zur Einstiegsseite"><span class="logo-mark">SH</span><span class="logo-text"><span class="logo-name">Stefan Hansen</span><span class="logo-tag">Entwicklung. Organisation. Transformation.</span></span></a><a class="portal-contact" href="#coaching-kontakt">Kontakt</a></div></header>
+  <header class="site-header"><div class="container header-inner"><a class="logo" href="index.html" aria-label="Stefan Hansen – zur Einstiegsseite"><span class="logo-mark">SH</span><span class="logo-text"><span class="logo-name">Stefan Hansen</span><span class="logo-tag">Entwicklung. Organisation. Transformation.</span></span></a><a class="portal-contact" href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt">Kontakt</a></div></header>
   <main class="coaching-expanded" id="inhalt">
     <div class="portal-shell coaching-main">
     <nav class="portal-breadcrumb" aria-label="Brotkrumennavigation"><a href="index.html">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Coaching</span></nav>
     <section class="coaching-intro" aria-labelledby="coaching-heading">
       <h1 id="coaching-heading">Coaching</h1>
       <p class="coaching-claim">Raum für das, was Sie beschäftigt, und für das, was daraus entstehen kann.</p>
-      <a class="portal-contact" href="#coaching-kontakt">Kontakt aufnehmen</a>
+      <a class="portal-contact" href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt">Kontakt aufnehmen</a>
     </section>
     </div>
     <div class="coaching-content">
@@ -97,7 +96,7 @@
 <p>Führung und persönliche Entwicklung sind branchenübergreifende Themen.</p></div></details><details class="coaching-detail" name="coaching-faq"><summary><h3>Kann Coaching eine Psychotherapie ersetzen?</h3></summary><div class="coaching-detail-body"><p>Nein. Coaching dient der persönlichen und beruflichen Reflexion und Entwicklung. Es beinhaltet keine Diagnostik oder Behandlung von Erkrankungen und ersetzt keine medizinische oder psychotherapeutische Behandlung.</p></div></details></div></div></section>
       <section class="coaching-section" id="coaching-gespraech" aria-labelledby="coaching-gespraech-title"><div class="container coaching-layout"><div class="coaching-section-heading"><h2 id="coaching-gespraech-title">Ein erstes Gespräch</h2></div><div class="coaching-copy"><p>Vielleicht gibt es eine Situation, die Sie schon länger beschäftigt, oder eine berufliche Entscheidung, die Ihnen schwerfällt.</p>
 <p>In einem unverbindlichen Gespräch können wir gemeinsam herausfinden, ob Coaching für Ihr Anliegen der passende Rahmen ist.</p>
-<a class="btn btn-primary" href="#coaching-kontakt">Kennenlerngespräch anfragen</a></div></div></section>
+<a class="btn btn-primary" href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt">Kennenlerngespräch anfragen</a></div></div></section>
       <section class="coaching-section coaching-section-soft" id="coaching-kontakt" aria-labelledby="coaching-kontakt-title">
         <div class="container coaching-layout">
           <div class="coaching-section-heading">
@@ -105,21 +104,9 @@
             <p class="coaching-contact-phone">Telefon: <a href="tel:+4917666810320">+49 176 66810320</a></p>
           </div>
           <div class="coaching-copy">
-            <p id="coaching-contact-unavailable">Anfragen per Formular sind derzeit noch nicht möglich. Für ein erstes Gespräch erreichen Sie mich unter der angegebenen Telefonnummer.</p>
-            <form class="contact-panel coaching-contact-form" id="coaching-contact-form" novalidate hidden>
-              <p class="required-note">Mit * gekennzeichnete Felder sind Pflichtfelder.</p>
-              <div class="form-grid">
-                <div class="field"><label for="coaching-name">Vorname, Name *</label><input id="coaching-name" name="name" type="text" autocomplete="name" required aria-describedby="coaching-name-error"><p class="field-error" id="coaching-name-error" aria-live="polite"></p></div>
-                <div class="field"><label for="coaching-email">E-Mail *</label><input id="coaching-email" name="email" type="email" autocomplete="email" required aria-describedby="coaching-email-error"><p class="field-error" id="coaching-email-error" aria-live="polite"></p></div>
-                <div class="field field-full"><label for="coaching-topic">Thema</label><select id="coaching-topic" name="topic"><option value="coaching">Coaching für mich</option><option value="coaching-unternehmen">Coaching für Mitarbeitende oder Führungskräfte</option></select></div>
-                <div class="field"><label for="coaching-company">Unternehmen <span class="opt">(optional)</span></label><input id="coaching-company" name="company" type="text" autocomplete="organization"></div>
-                <div class="field"><label for="coaching-phone">Telefon <span class="opt">(optional)</span></label><input id="coaching-phone" name="phone" type="tel" autocomplete="tel"></div>
-                <div class="field field-full"><label for="coaching-message">Nachricht <span class="opt">(optional)</span></label><textarea id="coaching-message" name="message" rows="4" aria-describedby="coaching-message-hint"></textarea><p class="coaching-field-hint" id="coaching-message-hint">Ein kurzer Hinweis zu Ihrem Anliegen genügt.</p></div>
-                <div class="field field-full"><div class="checkbox"><input id="coaching-privacy" name="privacy" type="checkbox" required aria-describedby="coaching-privacy-error"><label for="coaching-privacy">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Weitere Informationen in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>. *</label></div><p class="field-error" id="coaching-privacy-error" aria-live="polite"></p></div>
-              </div>
-              <p class="coaching-field-hint" id="coaching-contact-transport"></p>
-              <div class="form-footer"><button class="btn btn-primary" type="submit">Anfrage senden</button><p class="form-status" id="coaching-form-status" role="status" aria-live="polite"></p></div>
-            </form>
+            <p>Für Coaching und KI gibt es einen gemeinsamen Kontaktbereich. Dort können Sie Ihr Anliegen auswählen und ein erstes Gespräch anfragen.</p>
+            <p>Ein kurzer Hinweis genügt. Persönliche Einzelheiten besprechen wir im Gespräch.</p>
+            <a class="btn btn-primary" href="ki.html?thema=coaching&amp;v=kontakt-1#kontakt">Zum gemeinsamen Kontakt</a>
           </div>
         </div>
       </section>

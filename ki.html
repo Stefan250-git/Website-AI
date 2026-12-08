@@ -21,6 +21,7 @@
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1d37'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%239fd0bd' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffffff'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/styles.css?v=189">
+  <link rel="stylesheet" href="assets/css/kontakt.css?v=1">
 
   <script type="application/ld+json">
   {
@@ -481,84 +482,80 @@
       </div>
     </section>
 
-    <!-- ===================== Kontakt ===================== -->
+    <!-- ===================== Gemeinsamer Kontakt: Coaching und KI ===================== -->
     <section class="section" id="kontakt" aria-labelledby="kontakt-title">
       <div class="container split">
         <div class="span-5">
-          <p class="kicker">Kontakt</p>
+          <p class="kicker">Coaching &amp; KI/AI</p>
           <h2 id="kontakt-title">Lassen Sie uns sprechen.</h2>
-          <!-- Terminauswahl: Dialog unten im Dokument, Logik in assets/js/termine.js, Termine in config.js -->
-          <div class="termin-panel">
-            <p>Wählen Sie einen passenden Termin. Ich rufe Sie zu einem unverbindlichen, etwa 15-minütigen Kennenlerngespräch an.</p>
-            <button class="btn btn-on-green" type="button" data-open-termin aria-haspopup="dialog">Termin vereinbaren</button>
-            <p class="termin-chosen" id="termin-chosen" hidden>
-              Ihr Termin: <strong></strong>
-              <button class="termin-remove" type="button">entfernen</button>
-            </p>
+          <p class="contact-intro">Ob es um Ihre persönliche Entwicklung, Coaching im Unternehmen oder den Einsatz von KI geht: Hier erreichen Sie mich für ein unverbindliches erstes Gespräch.</p>
+          <ul class="contact-principles">
+            <li><strong>Ihr Anliegen steht im Mittelpunkt.</strong><span>Ein kurzer Hinweis genügt. Die Einzelheiten besprechen wir persönlich.</span></li>
+            <li><strong>Ein klarer nächster Schritt.</strong><span>Wir klären gemeinsam, ob und wie ich Sie unterstützen kann.</span></li>
+            <li><strong>Persönliches braucht einen passenden Rahmen.</strong><span>Vertrauliche Coachinginhalte und interne Unternehmensdetails gehören ins persönliche Gespräch.</span></li>
+          </ul>
+          <p class="contact-phone">Sie möchten direkt anrufen?<br><a href="tel:+4917666810320">+49 176 66810320</a></p>
+          <div class="termin-panel" id="contact-appointments" hidden>
+            <p>Optional: Wählen Sie einen Wunschtermin für einen etwa 15-minütigen Rückruf. Der Termin ist erst nach meiner persönlichen Bestätigung vereinbart.</p>
+            <button class="btn btn-on-green" type="button" data-open-termin aria-haspopup="dialog">Wunschtermin wählen</button>
+            <p class="termin-chosen" id="termin-chosen" hidden>Ihr Wunschtermin: <strong></strong> <button class="termin-remove" type="button">entfernen</button></p>
           </div>
         </div>
-
         <div class="span-7">
-          <form class="contact-panel" id="contact-form" novalidate>
-            <p class="required-note">Felder mit * sind Pflichtfelder. Bitte füllen Sie alle aus – nur dann kann ich Kontakt zu Ihnen aufnehmen.</p>
-            <input type="hidden" id="f-termin" name="termin">
-            <div class="form-grid">
-              <div class="field">
-                <label for="f-company">Unternehmen <span id="company-required" hidden>*</span></label>
-                <input id="f-company" name="company" type="text" autocomplete="organization" aria-describedby="company-error">
-                <p class="field-error" id="company-error" aria-live="polite"></p>
-              </div>
-              <div class="field">
-                <label for="f-name">Vorname, Name *</label>
-                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
-                <p class="field-error" id="name-error" aria-live="polite"></p>
-              </div>
-              <div class="field">
-                <label for="f-email">E-Mail *</label>
-                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
-                <p class="field-error" id="email-error" aria-live="polite"></p>
-              </div>
-              <div class="field">
-                <label for="f-topic">Thema *</label>
-                <select id="f-topic" name="topic" required aria-describedby="topic-error">
-                  <option value="">Bitte wählen</option>
-                  <!-- Werte: Unternehmens-Themen in B2B_TOPICS (main.js), Vorwahl über data-topic an den „Anfragen“-Links -->
-                  <option value="unternehmen">Für Unternehmen</option>
-                  <option value="bildungstraeger">Für Bildungsträger</option>
-                </select>
-                <p class="field-error" id="topic-error" aria-live="polite"></p>
-              </div>
-              <div class="field field-full">
-                <label for="f-phone">Telefon <span id="phone-required" hidden>*</span> <span class="opt phone-hint">(nur für telefonische Kontaktaufnahme oder Terminabstimmung)</span></label>
-                <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(nur für telefonische Kontaktaufnahme oder Terminabstimmung)" aria-describedby="phone-error">
-                <p class="field-error" id="phone-error" aria-live="polite"></p>
-              </div>
-              <div class="field field-full">
-                <label for="f-message" class="visually-hidden">Nachricht (optional)</label>
-                <textarea id="f-message" name="message" rows="2" placeholder="Nachricht (optional)"></textarea>
-              </div>
-              <!-- KI-Check als Anhang (main.js): ausgefüllt → Ergebnis, sonst „mitsenden?“ – Haken öffnet den Check -->
-              <div class="field field-full check-attach" id="check-attach" hidden>
-                <div class="check-attach-head">
-                  <strong>Ihr KI-Check</strong>
-                  <label class="check-attach-toggle"><input id="f-check" type="checkbox"> mitsenden<span class="check-attach-q" id="check-attach-q" aria-describedby="check-attach-tip" hidden>?</span></label>
-                  <span class="check-attach-tip" id="check-attach-tip" role="tooltip" hidden>Der Check ist nicht ausgefüllt und wird nicht als Gesprächsvorbereitung mitgeschickt. Haken setzen öffnet den Check.</span>
+          <form class="contact-panel" id="contact-form" novalidate aria-labelledby="contact-form-title">
+            <h3 id="contact-form-title">Ihr Anliegen</h3>
+            <div class="contact-availability" id="contact-unavailable" role="status"><strong>Online-Anfragen sind noch nicht freigeschaltet.</strong>Sie erreichen mich telefonisch unter <a href="tel:+4917666810320">+49 176 66810320</a>. Über dieses Formular werden derzeit keine Angaben übermittelt.</div>
+            <noscript><p class="contact-availability">Für die Formularfunktion benötigen Sie JavaScript. Alternativ erreichen Sie mich über die angegebene Telefonnummer.</p></noscript>
+            <p class="required-note">* Pflichtangabe. Unternehmen, Name und Nachricht sind freiwillig. Eine E-Mail-Adresse oder Telefonnummer genügt für die Antwort; für einen Rückruf benötige ich Ihre Telefonnummer.</p>
+            <fieldset class="contact-fields" id="contact-fields" disabled>
+              <legend class="visually-hidden">Angaben zu Ihrer Anfrage</legend>
+              <input type="hidden" id="f-termin" name="termin">
+              <div class="form-grid">
+                <div class="field field-full">
+                  <label for="f-topic">Worum geht es? *</label>
+                  <select id="f-topic" name="topic" required aria-describedby="topic-error topic-hint">
+                    <option value="">Bitte wählen</option>
+                    <optgroup label="Coaching">
+                      <option value="coaching">Coaching für mich</option>
+                      <option value="coaching-unternehmen">Coaching für Mitarbeitende oder Führungskräfte</option>
+                    </optgroup>
+                    <optgroup label="KI/AI">
+                      <option value="unternehmen">KI für Unternehmen</option>
+                      <option value="bildungstraeger">KI für Bildungsträger</option>
+                      <option value="ki-alltag">KI im Alltag</option>
+                      <option value="ki-orientierung">KI verstehen und einsetzen – erste Orientierung</option>
+                    </optgroup>
+                    <option value="offen">Noch offen / anderes Anliegen</option>
+                  </select>
+                  <p class="field-error" id="topic-error" aria-live="polite"></p>
+                  <p class="contact-field-hint contact-topic-note" id="topic-hint" aria-live="polite">Sie müssen Ihr Anliegen noch nicht genau einordnen können.</p>
                 </div>
-                <p class="check-attach-note" id="check-attach-note" hidden>Nicht ausgefüllt – wird nicht als Gesprächsvorbereitung mitgeschickt.</p>
-                <pre class="check-attach-body" id="check-attach-body" hidden></pre>
-              </div>
-              <div class="field field-full">
-                <div class="checkbox">
-                  <input id="f-privacy" name="privacy" type="checkbox" required aria-describedby="privacy-error">
-                  <label for="f-privacy">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Weitere Informationen in der <a href="datenschutz.html">Datenschutzerklärung</a>. *</label>
+                <div class="field"><label for="f-name">Ihr Name <span class="opt">(optional)</span></label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="120"></div>
+                <div class="field"><label for="f-company">Unternehmen / Bildungsträger <span class="opt">(optional)</span></label><input id="f-company" name="company" type="text" autocomplete="organization" maxlength="180"></div>
+                <div class="field field-full"><label for="f-reply">Wie darf ich antworten? *</label><select id="f-reply" name="reply" required><option value="email">Per E-Mail</option><option value="phone">Bitte rufen Sie mich an</option></select></div>
+                <div class="field">
+                  <label for="f-email">E-Mail <span id="email-required">*</span><span id="email-optional" class="opt" hidden> (optional)</span></label>
+                  <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error"><p class="field-error" id="email-error" aria-live="polite"></p>
                 </div>
-                <p class="field-error" id="privacy-error" aria-live="polite"></p>
+                <div class="field">
+                  <label for="f-phone">Telefon <span id="phone-required" hidden>*</span><span id="phone-optional" class="opt"> (optional)</span></label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" maxlength="60" aria-describedby="phone-error phone-hint"><p class="field-error" id="phone-error" aria-live="polite"></p><p class="contact-field-hint" id="phone-hint">Nur für einen gewünschten Rückruf erforderlich.</p>
+                </div>
+                <div class="field field-full">
+                  <label for="f-message">Was möchten Sie besprechen? <span class="opt">(optional)</span></label><textarea id="f-message" name="message" rows="4" maxlength="3000" aria-describedby="message-hint"></textarea>
+                  <p class="contact-field-hint" id="message-hint">Ein kurzer Hinweis genügt. Bitte verzichten Sie auf Gesundheitsdaten, Angaben über andere Personen und vertrauliche Unternehmensinformationen.</p>
+                </div>
+                <div class="field field-full check-attach" id="check-attach" hidden>
+                  <div class="check-attach-head"><strong>Ihr KI-Check <span class="opt">(optional)</span></strong><label class="check-attach-toggle"><input id="f-check" type="checkbox"> Ergebnis mitsenden</label></div>
+                  <p class="contact-field-hint" id="check-attach-note">Nur für KI-Anfragen. Sie entscheiden, ob Ihr Ergebnis beigefügt wird.</p><pre class="check-attach-body" id="check-attach-body" hidden></pre>
+                </div>
+                <div class="field field-full">
+                  <div class="checkbox"><input id="f-privacy" name="privacy" type="checkbox" required aria-describedby="privacy-error"><label for="f-privacy">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Weitere Informationen in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>. *</label></div><p class="field-error" id="privacy-error" aria-live="polite"></p>
+                </div>
               </div>
-            </div>
-            <div class="form-footer">
-              <button class="btn btn-primary" type="submit">Anfragen</button>
-              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            </div>
+            </fieldset>
+            <p class="contact-field-hint contact-transport" id="contact-transport"></p>
+            <div class="form-footer"><button class="btn btn-primary" type="submit" disabled>Anfrage senden</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></div>
           </form>
         </div>
       </div>
@@ -616,8 +613,8 @@
   <dialog class="check-dialog termin-dialog" id="termin-dialog" aria-labelledby="termin-title">
     <button class="check-close" type="button" aria-label="Terminauswahl schließen">×</button>
     <div class="check-stage">
-      <p class="kicker">Screening</p>
-      <h2 id="termin-title">Termin wählen</h2>
+      <p class="kicker">Kennenlerngespräch für Coaching oder KI</p>
+      <h2 id="termin-title">Wunschtermin wählen</h2>
       <p class="check-lead termin-today"></p>
       <ul class="termin-list"></ul>
       <p class="check-note">Ausgegraute Termine sind bereits vergeben. Ich bestätige Ihren Termin nach Eingang der Anfrage.</p>
@@ -741,10 +738,11 @@
   </footer>
 
   <script src="assets/js/config.js?v=17"></script>
-  <script src="assets/js/main.js?v=47"></script>
+  <script src="assets/js/main.js?v=48"></script>
+  <script src="assets/js/kontakt.js?v=1"></script>
   <script src="assets/js/ki-check.js?v=19"></script>
   <script src="assets/js/glossar.js?v=15"></script>
-  <script src="assets/js/termine.js?v=2"></script>
+  <script src="assets/js/termine.js?v=3"></script>
   <script src="assets/js/wissensfluss.js?v=4"></script>
   <script src="assets/js/paul-wissen.js?v=35"></script>
   <script src="assets/js/paul.js?v=30"></script>

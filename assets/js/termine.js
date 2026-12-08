@@ -56,9 +56,10 @@
   function choose(text) {
     field.value = text;
     save(text);
+    field.dispatchEvent(new Event("change", { bubbles: true }));
     chosen.hidden = !text;
     chosen.querySelector("strong").textContent = text;
-    opener.textContent = text ? "Termin ändern" : "Termin vereinbaren";
+    opener.textContent = text ? "Wunschtermin ändern" : "Wunschtermin wählen";
   }
 
   function render() {

@@ -1,0 +1,30 @@
+/* Gemeinsamer Kontaktbereich für Coaching und KI. */
+#kontakt { scroll-margin-top: 88px; }
+#kontakt .split > * { min-width: 0; }
+#kontakt h2 { font-size: clamp(2rem, 3.8vw, 3.4rem); hyphens: none; overflow-wrap: normal; }
+#kontakt .contact-intro { margin-top: 20px; }
+#kontakt .contact-principles { display: grid; gap: 16px; margin-top: 28px; padding: 0; list-style: none; }
+#kontakt .contact-principles li { padding-left: 16px; border-left: 3px solid var(--green); }
+#kontakt .contact-principles strong { display: block; color: var(--green-dark); }
+#kontakt .contact-principles span { display: block; color: var(--navy-80); font-size: .95rem; }
+#kontakt .contact-phone { margin-top: 24px; }
+#kontakt .contact-phone a { font-weight: 600; white-space: nowrap; }
+#kontakt .contact-availability { margin-bottom: 20px; padding: 16px; border: 1px solid var(--green); border-radius: 10px; background: #edf4f0; color: var(--navy); }
+#kontakt .contact-availability strong { display: block; }
+#kontakt .contact-fields { min-width: 0; margin: 0; padding: 0; border: 0; }
+#kontakt .contact-fields:disabled input,
+#kontakt .contact-fields:disabled select,
+#kontakt .contact-fields:disabled textarea { background: #f5f3ee; opacity: 1; color: var(--muted); }
+#kontakt .contact-field-hint { color: var(--muted); font-size: .88rem; line-height: 1.55; }
+#kontakt .contact-topic-note { padding: 12px 14px; background: #edf4f0; border-radius: 8px; color: var(--green-dark); }
+#kontakt .contact-panel h3 { margin-bottom: 12px; font-size: 1.4rem; }
+#kontakt .field textarea { min-height: 108px; }
+#kontakt .field input, #kontakt .field select { min-height: 44px; }
+#kontakt .form-grid { gap: 18px; }
+#kontakt [hidden] { display: none !important; }
+#kontakt button:disabled { cursor: not-allowed; opacity: .6; }
+#kontakt .contact-transport { margin-top: 18px; }
+@media (max-width: 600px) {
+  #kontakt .form-grid { grid-template-columns: minmax(0, 1fr); }
+  #kontakt .contact-panel { padding: 24px 16px; }
+}
