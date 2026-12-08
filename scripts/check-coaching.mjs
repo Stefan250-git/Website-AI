@@ -24,9 +24,9 @@ assert.equal((html.match(/name="coaching-themen"/g) || []).length, 6);
 assert.equal((html.match(/name="coaching-faq"/g) || []).length, 6);
 assert(!html.includes('href="ki.html#kontakt"'));
 
-// Alle vorhandenen Projektdateien außer der Coachingseite bleiben unverändert (Git-Zeilenenden beachten).
+// Die KI-Dateien bleiben unverändert; Coaching und Einstieg sind zur Bearbeitung freigegeben.
 const oldFiles = execFileSync("git", ["ls-tree", "-r", "--name-only", "-z", baseline], { encoding: "utf8" }).split("\0").filter(Boolean);
-const frozenChanges = execFileSync("git", ["diff", "--name-only", baseline, "--", ...oldFiles.filter(file => file !== "coaching.html")], { encoding: "utf8" });
+const frozenChanges = execFileSync("git", ["diff", "--name-only", baseline, "--", ...oldFiles.filter(file => !["coaching.html", "index.html"].includes(file))], { encoding: "utf8" });
 assert.equal(frozenChanges.trim(), "", "Unexpected changes outside the coaching page: " + frozenChanges);
 
 // Inhaltliche Vollständigkeit gegen die verbindliche, lokal gesicherte Quelle.
